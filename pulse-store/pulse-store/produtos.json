@@ -1,0 +1,12 @@
+[
+  { "id": 1, "nome": "Teclado Mecânico Aura 75", "categoria": "Teclados", "preco": 799.90, "emEstoque": true, "imagem": "images/teclado-aura.svg" },
+  { "id": 2, "nome": "Mouse Orbit Pro", "categoria": "Mouses", "preco": 449.90, "emEstoque": true, "imagem": "images/mouse-orbit.svg" },
+  { "id": 3, "nome": "Headset Halo X", "categoria": "Áudio", "preco": 899.90, "emEstoque": true, "imagem": "images/headset-halo.svg" },
+  { "id": 4, "nome": "Monitor Vista 27\" 4K", "categoria": "Telas e vídeo", "preco": 2899.00, "emEstoque": true, "imagem": "images/monitor-vista.svg" },
+  { "id": 5, "nome": "Webcam Lume 4K", "categoria": "Telas e vídeo", "preco": 599.90, "emEstoque": false, "imagem": "images/webcam-lume.svg" },
+  { "id": 6, "nome": "SSD Portátil Flux 1 TB", "categoria": "Acessórios", "preco": 649.90, "emEstoque": true, "imagem": "images/ssd-flux.svg" },
+  { "id": 7, "nome": "Hub USB-C Nexus 8 em 1", "categoria": "Acessórios", "preco": 389.90, "emEstoque": true, "imagem": "images/hub-nexus.svg" },
+  { "id": 8, "nome": "Mousepad Vapor XL", "categoria": "Mouses", "preco": 149.90, "emEstoque": true, "imagem": "images/mousepad-vapor.svg" },
+  { "id": 9, "nome": "Caixa de Som Echo Mini", "categoria": "Áudio", "preco": 499.90, "emEstoque": false, "imagem": "images/caixa-echo.svg" },
+  { "id": 10, "nome": "Suporte Elevate para Notebook", "categoria": "Acessórios", "preco": 259.90, "emEstoque": true, "imagem": "images/suporte-elevate.svg" }
+]

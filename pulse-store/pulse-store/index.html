@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Pulse Store: periféricos para quem trabalha e joga em alto nível.">
+  <title>Pulse Store | Periféricos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo__barra">
+      <a class="marca" href="#inicio" aria-label="Pulse Store, início">Pulse Store</a>
+      <button type="button" class="sacola" id="sacola" aria-label="Sacola: 0 itens">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8zm3 0V7a3 3 0 016 0v1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <span class="sacola__n" id="contador" aria-hidden="true">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h1>Pulse Store.</h1>
+    <p>Teclados, telas e áudio feitos para durar a jornada inteira.</p>
+  </section>
+
+  <div class="controles" role="region" aria-label="Filtros da vitrine">
+    <div class="segmentos" id="filtros" role="group" aria-label="Categorias"></div>
+    <div class="busca">
+      <input type="search" id="busca" placeholder="Buscar produto" aria-label="Buscar produto pelo nome" autocomplete="off">
+      <select id="ordem" aria-label="Ordenar produtos">
+        <option value="padrao">Em destaque</option>
+        <option value="menor">Menor preço</option>
+        <option value="maior">Maior preço</option>
+        <option value="nome">Nome (A–Z)</option>
+      </select>
+    </div>
+  </div>
+
+  <main id="vitrine" aria-live="polite" aria-busy="true"></main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="rodape">
+    <p>Pulse Store é uma loja fictícia criada para uma atividade acadêmica. Nenhuma compra é processada.</p>
+    <p>Preços em reais (R$). Imagens ilustrativas em SVG.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
